@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introduction to Single Page Applications</title>
+    <meta name="description" content="A comprehensive presentation covering Single Page Applications - definition, benefits, principles, technologies, and challenges.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation" id="presentation">
+
+        <!-- ==================== SLIDE 1: TITLE ==================== -->
+        <section class="slide active" data-slide="0">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content title-slide">
+                <div class="floating-icons">
+                    <span class="float-icon" style="--delay:0s;--x:10%;--y:20%;">⚛️</span>
+                    <span class="float-icon" style="--delay:1s;--x:85%;--y:15%;">🟢</span>
+                    <span class="float-icon" style="--delay:2s;--x:75%;--y:75%;">🔥</span>
+                    <span class="float-icon" style="--delay:0.5s;--x:15%;--y:80%;">🅰️</span>
+                    <span class="float-icon" style="--delay:1.5s;--x:90%;--y:50%;">▲</span>
+                </div>
+                <div class="badge animate-in">📘 Web Development</div>
+                <h1 class="title animate-in delay-1">Introduction to<br><span class="gradient-text">Single Page Applications</span></h1>
+                <p class="subtitle animate-in delay-2">Exploring modern web architecture for faster, smoother user experiences</p>
+                <div class="title-meta animate-in delay-3">
+                    <span class="meta-chip"><span class="dot"></span> Interactive Presentation</span>
+                    <span class="meta-chip">📅 2026</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 2: TABLE OF CONTENTS ==================== -->
+        <section class="slide" data-slide="1">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">📑 Overview</div>
+                <h2 class="slide-title animate-in delay-1">Table of Contents</h2>
+                <div class="toc-grid animate-in delay-2">
+                    <div class="toc-item" data-goto="2">
+                        <div class="toc-number">01</div>
+                        <div class="toc-text">
+                            <h3>Definition</h3>
+                            <p>What are Single Page Applications?</p>
+                        </div>
+                        <div class="toc-arrow">→</div>
+                    </div>
+                    <div class="toc-item" data-goto="3">
+                        <div class="toc-number">02</div>
+                        <div class="toc-text">
+                            <h3>MPA vs SPA</h3>
+                            <p>Traditional vs Modern approach</p>
+                        </div>
+                        <div class="toc-arrow">→</div>
+                    </div>
+                    <div class="toc-item" data-goto="5">
+                        <div class="toc-number">03</div>
+                        <div class="toc-text">
+                            <h3>Benefits</h3>
+                            <p>Why choose SPAs?</p>
+                        </div>
+                        <div class="toc-arrow">→</div>
+                    </div>
+                    <div class="toc-item" data-goto="6">
+                        <div class="toc-number">04</div>
+                        <div class="toc-text">
+                            <h3>Principles</h3>
+                            <p>Core architectural concepts</p>
+                        </div>
+                        <div class="toc-arrow">→</div>
+                    </div>
+                    <div class="toc-item" data-goto="7">
+                        <div class="toc-number">05</div>
+                        <div class="toc-text">
+                            <h3>Technologies</h3>
+                            <p>Frameworks & libraries</p>
+                        </div>
+                        <div class="toc-arrow">→</div>
+                    </div>
+                    <div class="toc-item" data-goto="9">
+                        <div class="toc-number">06</div>
+                        <div class="toc-text">
+                            <h3>Challenges</h3>
+                            <p>Limitations & solutions</p>
+                        </div>
+                        <div class="toc-arrow">→</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 3: DEFINITION ==================== -->
+        <section class="slide" data-slide="2">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">01 — Definition</div>
+                <h2 class="slide-title animate-in delay-1">What is a <span class="gradient-text">Single Page Application</span>?</h2>
+                <div class="two-col">
+                    <div class="col-text animate-in delay-2">
+                        <div class="definition-box">
+                            <div class="def-icon">📖</div>
+                            <p>A <strong>Single Page Application (SPA)</strong> is a web application that loads a <em>single HTML page</em> and dynamically updates content as the user interacts — <strong>without requiring full page reloads</strong>.</p>
+                        </div>
+                        <div class="key-points">
+                            <div class="key-point">
+                                <span class="kp-icon">🔄</span>
+                                <div>
+                                    <strong>Dynamic Updates</strong>
+                                    <p>Content is updated in-place using JavaScript and AJAX/Fetch calls</p>
+                                </div>
+                            </div>
+                            <div class="key-point">
+                                <span class="kp-icon">📄</span>
+                                <div>
+                                    <strong>Single HTML File</strong>
+                                    <p>The browser loads one HTML document and then rewrites it dynamically</p>
+                                </div>
+                            </div>
+                            <div class="key-point">
+                                <span class="kp-icon">⚡</span>
+                                <div>
+                                    <strong>Fast & Fluid</strong>
+                                    <p>Feels like a native desktop or mobile app with instant transitions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-image animate-in delay-3">
+                        <img src="assets/spa_concept.png" alt="SPA Concept Illustration" class="slide-image">
+                        <div class="image-caption">SPAs communicate with the server via APIs</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 4: MPA vs SPA ==================== -->
+        <section class="slide" data-slide="3">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">02 — Comparison</div>
+                <h2 class="slide-title animate-in delay-1"><span class="gradient-text">MPA</span> vs <span class="gradient-text">SPA</span></h2>
+                <div class="comparison-container animate-in delay-2">
+                    <div class="comparison-card mpa-card">
+                        <div class="comp-header">
+                            <div class="comp-icon">📄📄📄</div>
+                            <h3>Multi-Page Application</h3>
+                            <span class="comp-tag tag-traditional">Traditional</span>
+                        </div>
+                        <div class="comp-flow">
+                            <div class="flow-step">
+                                <span class="flow-num">1</span>
+                                <p>User clicks a link</p>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="flow-num">2</span>
+                                <p>Browser sends request to server</p>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="flow-num">3</span>
+                                <p>Server renders <strong>entire new HTML page</strong></p>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="flow-num">4</span>
+                                <p>Browser reloads everything (CSS, JS, images)</p>
+                            </div>
+                        </div>
+                        <div class="comp-example">
+                            <span>Examples:</span> Wikipedia, Amazon, eBay
+                        </div>
+                    </div>
+
+                    <div class="vs-divider">
+                        <span>VS</span>
+                    </div>
+
+                    <div class="comparison-card spa-card">
+                        <div class="comp-header">
+                            <div class="comp-icon">📄✨</div>
+                            <h3>Single Page Application</h3>
+                            <span class="comp-tag tag-modern">Modern</span>
+                        </div>
+                        <div class="comp-flow">
+                            <div class="flow-step">
+                                <span class="flow-num">1</span>
+                                <p>User clicks a link</p>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="flow-num">2</span>
+                                <p>JavaScript intercepts the event</p>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="flow-num">3</span>
+                                <p>Fetches <strong>only the needed JSON data</strong></p>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <span class="flow-num">4</span>
+                                <p>Updates the DOM — no page reload!</p>
+                            </div>
+                        </div>
+                        <div class="comp-example">
+                            <span>Examples:</span> Gmail, Google Maps, Trello
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 5: MPA vs SPA COMPARISON TABLE ==================== -->
+        <section class="slide" data-slide="4">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">02 — Comparison (Continued)</div>
+                <h2 class="slide-title animate-in delay-1">Feature <span class="gradient-text">Comparison</span></h2>
+                <div class="table-container animate-in delay-2">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th class="mpa-col">MPA</th>
+                                <th class="spa-col">SPA</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="feature-name">Page Reload</td>
+                                <td class="mpa-col">Full page reload on navigation</td>
+                                <td class="spa-col">No reload — dynamic updates</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Speed</td>
+                                <td class="mpa-col">Slower — re-downloads everything</td>
+                                <td class="spa-col">Faster after initial load</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">User Experience</td>
+                                <td class="mpa-col">Page flickers, less smooth</td>
+                                <td class="spa-col">Smooth, app-like experience</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Server Load</td>
+                                <td class="mpa-col">Higher — renders full pages</td>
+                                <td class="spa-col">Lower — sends JSON data only</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">SEO</td>
+                                <td class="mpa-col">✅ Naturally SEO-friendly</td>
+                                <td class="spa-col">⚠️ Requires SSR / pre-rendering</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Development</td>
+                                <td class="mpa-col">Simpler, server-driven</td>
+                                <td class="spa-col">Complex, framework-driven</td>
+                            </tr>
+                            <tr>
+                                <td class="feature-name">Initial Load</td>
+                                <td class="mpa-col">✅ Fast initial load</td>
+                                <td class="spa-col">⚠️ Heavier initial bundle</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 6: BENEFITS ==================== -->
+        <section class="slide" data-slide="5">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">03 — Advantages</div>
+                <h2 class="slide-title animate-in delay-1">Benefits of <span class="gradient-text">SPAs</span></h2>
+                <div class="benefits-grid animate-in delay-2">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>Blazing Fast</h3>
+                        <p>After the initial load, navigation is near-instant since only data (JSON) is transferred — not entire HTML pages.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🎯</div>
+                        <h3>Better UX</h3>
+                        <p>Smooth transitions, no white-screen flashes, and fluid interactions deliver a native app-like feel in the browser.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🔧</div>
+                        <h3>Decoupled Architecture</h3>
+                        <p>Clear separation between frontend and backend via APIs. Teams can work independently and deploy separately.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">📱</div>
+                        <h3>Mobile-Ready</h3>
+                        <p>The same API backend can serve web SPAs, mobile apps, and other clients — write once, consume anywhere.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💾</div>
+                        <h3>Caching & Offline</h3>
+                        <p>SPAs can cache data locally and even work offline using Service Workers and local storage strategies.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🔁</div>
+                        <h3>Reusable Components</h3>
+                        <p>UI is built with modular, reusable components leading to faster development and consistent design patterns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 7: PRINCIPLES ==================== -->
+        <section class="slide" data-slide="6">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">04 — Core Concepts</div>
+                <h2 class="slide-title animate-in delay-1">SPA <span class="gradient-text">Principles</span></h2>
+                <div class="principles-container animate-in delay-2">
+                    <div class="principle-card">
+                        <div class="principle-num">01</div>
+                        <div class="principle-content">
+                            <h3>Client-Side Routing</h3>
+                            <p>Navigation is handled entirely in the browser using the <strong>History API</strong>. The URL changes without sending a request to the server. Libraries like React Router or Vue Router manage routes.</p>
+                            <code class="code-snippet">window.history.pushState({}, '', '/about')</code>
+                        </div>
+                    </div>
+                    <div class="principle-card">
+                        <div class="principle-num">02</div>
+                        <div class="principle-content">
+                            <h3>Component-Based Architecture</h3>
+                            <p>The UI is broken into small, self-contained, reusable <strong>components</strong>. Each component manages its own state, template, and logic — making code modular and maintainable.</p>
+                            <code class="code-snippet">&lt;UserCard name="John" role="admin" /&gt;</code>
+                        </div>
+                    </div>
+                    <div class="principle-card">
+                        <div class="principle-num">03</div>
+                        <div class="principle-content">
+                            <h3>State Management</h3>
+                            <p>Application data is managed in a <strong>centralized store</strong> (Redux, Vuex, Pinia), ensuring predictable data flow and making complex UIs easier to debug and test.</p>
+                            <code class="code-snippet">store.dispatch('fetchUsers')</code>
+                        </div>
+                    </div>
+                    <div class="principle-card">
+                        <div class="principle-num">04</div>
+                        <div class="principle-content">
+                            <h3>Asynchronous Data Fetching</h3>
+                            <p>SPAs communicate with the backend via <strong>REST APIs</strong> or <strong>GraphQL</strong> using asynchronous requests (Fetch/Axios), updating only the relevant parts of the page.</p>
+                            <code class="code-snippet">const data = await fetch('/api/users').then(r => r.json())</code>
+                        </div>
+                    </div>
+                    <div class="principle-card">
+                        <div class="principle-num">05</div>
+                        <div class="principle-content">
+                            <h3>Virtual DOM / Reactivity</h3>
+                            <p>Frameworks use a <strong>Virtual DOM</strong> (React) or <strong>fine-grained reactivity</strong> (Vue, Svelte) to efficiently detect changes and update only the DOM nodes that actually changed.</p>
+                            <code class="code-snippet">// Only the changed &lt;li&gt; re-renders, not the entire list</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 8: TECHNOLOGIES ==================== -->
+        <section class="slide" data-slide="7">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">05 — Frameworks & Libraries</div>
+                <h2 class="slide-title animate-in delay-1">SPA <span class="gradient-text">Technologies</span></h2>
+                <div class="tech-showcase animate-in delay-2">
+                    <div class="tech-card" style="--accent: #61DAFB;">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <circle cx="50" cy="50" r="8" fill="#61DAFB"/>
+                                <ellipse cx="50" cy="50" rx="45" ry="18" fill="none" stroke="#61DAFB" stroke-width="2"/>
+                                <ellipse cx="50" cy="50" rx="45" ry="18" fill="none" stroke="#61DAFB" stroke-width="2" transform="rotate(60 50 50)"/>
+                                <ellipse cx="50" cy="50" rx="45" ry="18" fill="none" stroke="#61DAFB" stroke-width="2" transform="rotate(120 50 50)"/>
+                            </svg>
+                        </div>
+                        <h3>React</h3>
+                        <p class="tech-by">by Meta (Facebook)</p>
+                        <p class="tech-desc">Component-based library using JSX and a Virtual DOM. Massive ecosystem with React Router, Redux, and Next.js.</p>
+                        <div class="tech-tags">
+                            <span>Virtual DOM</span><span>JSX</span><span>Hooks</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-card" style="--accent: #42B883;">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <polygon points="50,10 90,80 10,80" fill="none" stroke="#42B883" stroke-width="3"/>
+                                <polygon points="50,25 75,72 25,72" fill="none" stroke="#35495E" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <h3>Vue.js</h3>
+                        <p class="tech-by">by Evan You</p>
+                        <p class="tech-desc">Progressive framework that's easy to learn. Template-based with reactivity system, Vuex/Pinia for state management.</p>
+                        <div class="tech-tags">
+                            <span>Reactive</span><span>Templates</span><span>Composition API</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-card" style="--accent: #FF3E00;">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <path d="M70,15 C55,5 35,10 30,25 C20,15 10,30 15,45 C5,40 5,60 20,65 C15,75 25,85 40,82 C35,92 50,98 60,88 C70,95 85,88 82,75 C92,78 98,60 85,52 C95,45 90,28 78,25 C85,18 80,10 70,15Z" fill="none" stroke="#FF3E00" stroke-width="2.5"/>
+                            </svg>
+                        </div>
+                        <h3>Svelte</h3>
+                        <p class="tech-by">by Rich Harris</p>
+                        <p class="tech-desc">Compile-time framework — no Virtual DOM! Shifts work to build time for smaller bundles and better runtime performance.</p>
+                        <div class="tech-tags">
+                            <span>Compiler</span><span>No VDOM</span><span>Lightweight</span>
+                        </div>
+                    </div>
+
+                    <div class="tech-card" style="--accent: #DD0031;">
+                        <div class="tech-logo">
+                            <svg viewBox="0 0 100 100" width="60" height="60">
+                                <polygon points="50,8 92,28 85,82 50,98 15,82 8,28" fill="none" stroke="#DD0031" stroke-width="2.5"/>
+                                <text x="50" y="62" text-anchor="middle" fill="#DD0031" font-size="28" font-weight="bold" font-family="Inter">A</text>
+                            </svg>
+                        </div>
+                        <h3>Angular</h3>
+                        <p class="tech-by">by Google</p>
+                        <p class="tech-desc">Full-featured, opinionated framework with TypeScript, dependency injection, RxJS, and a powerful CLI built-in.</p>
+                        <div class="tech-tags">
+                            <span>TypeScript</span><span>RxJS</span><span>Full Framework</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 9: TECHNOLOGIES (More) ==================== -->
+        <section class="slide" data-slide="8">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">05 — Ecosystem</div>
+                <h2 class="slide-title animate-in delay-1">Supporting <span class="gradient-text">Technologies</span></h2>
+                <div class="ecosystem-grid animate-in delay-2">
+                    <div class="eco-card">
+                        <div class="eco-icon" style="color:#000;">▲</div>
+                        <h3>Next.js</h3>
+                        <p>React meta-framework with SSR, SSG, API routes, and file-based routing. The go-to for production React apps.</p>
+                    </div>
+                    <div class="eco-card">
+                        <div class="eco-icon" style="color:#BD34FE;">⚡</div>
+                        <h3>Vite</h3>
+                        <p>Lightning-fast build tool and dev server powered by native ES modules. Works with React, Vue, and Svelte.</p>
+                    </div>
+                    <div class="eco-card">
+                        <div class="eco-icon" style="color:#F7DF1E;">{ }</div>
+                        <h3>REST / GraphQL</h3>
+                        <p>APIs that SPAs consume. REST uses endpoints; GraphQL lets the client query exactly the data it needs.</p>
+                    </div>
+                    <div class="eco-card">
+                        <div class="eco-icon" style="color:#764ABC;">🗄️</div>
+                        <h3>State Management</h3>
+                        <p>Redux, Pinia, Zustand, MobX — tools that manage shared state across components predictably.</p>
+                    </div>
+                    <div class="eco-card">
+                        <div class="eco-icon" style="color:#E535AB;">🧭</div>
+                        <h3>Client-Side Routers</h3>
+                        <p>React Router, Vue Router, SvelteKit routing — handle URL changes without server round-trips.</p>
+                    </div>
+                    <div class="eco-card">
+                        <div class="eco-icon" style="color:#2196F3;">🔧</div>
+                        <h3>Service Workers</h3>
+                        <p>Enable offline support, caching strategies, and push notifications — key to Progressive Web Apps (PWAs).</p>
+                    </div>
+                </div>
+                <div class="tech-image-row animate-in delay-3">
+                    <img src="assets/tech_logos.png" alt="Technology Logos" class="tech-banner-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: CHALLENGES ==================== -->
+        <section class="slide" data-slide="9">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content">
+                <div class="section-label animate-in">06 — Limitations</div>
+                <h2 class="slide-title animate-in delay-1">SPA <span class="gradient-text">Challenges</span></h2>
+                <div class="challenges-grid animate-in delay-2">
+                    <div class="challenge-card">
+                        <div class="challenge-icon">🔍</div>
+                        <div class="challenge-content">
+                            <h3>SEO Difficulties</h3>
+                            <p>Search engines may struggle to index dynamically rendered content. The page source is often an empty <code>&lt;div id="app"&gt;</code>.</p>
+                            <div class="challenge-solution">
+                                <strong>✅ Solution:</strong> Use Server-Side Rendering (SSR) with Next.js or Nuxt.js, or pre-rendering tools.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="challenge-card">
+                        <div class="challenge-icon">🐌</div>
+                        <div class="challenge-content">
+                            <h3>Initial Load Time</h3>
+                            <p>The entire application bundle (JS, CSS) must be downloaded before the user sees anything. Large apps can have heavy bundles.</p>
+                            <div class="challenge-solution">
+                                <strong>✅ Solution:</strong> Code splitting, lazy loading, and tree-shaking to reduce bundle size.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="challenge-card">
+                        <div class="challenge-icon">🧠</div>
+                        <div class="challenge-content">
+                            <h3>Memory Management</h3>
+                            <p>Since the page never fully reloads, memory leaks can accumulate over long sessions if components aren't properly cleaned up.</p>
+                            <div class="challenge-solution">
+                                <strong>✅ Solution:</strong> Proper component lifecycle cleanup and performance monitoring tools.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="challenge-card">
+                        <div class="challenge-icon">🔐</div>
+                        <div class="challenge-content">
+                            <h3>Security Concerns</h3>
+                            <p>Client-side logic is exposed in the browser. SPAs are more susceptible to XSS (Cross-Site Scripting) attacks.</p>
+                            <div class="challenge-solution">
+                                <strong>✅ Solution:</strong> Input sanitization, Content Security Policies (CSP), and secure token handling (JWT).
+                            </div>
+                        </div>
+                    </div>
+                    <div class="challenge-card">
+                        <div class="challenge-icon">🔗</div>
+                        <div class="challenge-content">
+                            <h3>Browser History & Navigation</h3>
+                            <p>Back/forward buttons and deep linking require careful implementation since the browser doesn't naturally track SPA state.</p>
+                            <div class="challenge-solution">
+                                <strong>✅ Solution:</strong> Proper use of History API and client-side routing libraries.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="challenge-card">
+                        <div class="challenge-icon">♿</div>
+                        <div class="challenge-content">
+                            <h3>Accessibility</h3>
+                            <p>Dynamic content updates may not be announced to screen readers. Focus management becomes complex without page reloads.</p>
+                            <div class="challenge-solution">
+                                <strong>✅ Solution:</strong> ARIA attributes, focus management, and live regions for dynamic content announcements.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: THANK YOU ==================== -->
+        <section class="slide" data-slide="10">
+            <div class="slide-bg-pattern"></div>
+            <div class="slide-content title-slide">
+                <div class="floating-icons">
+                    <span class="float-icon" style="--delay:0s;--x:8%;--y:25%;">🚀</span>
+                    <span class="float-icon" style="--delay:1.2s;--x:88%;--y:20%;">💡</span>
+                    <span class="float-icon" style="--delay:0.6s;--x:80%;--y:70%;">🎯</span>
+                    <span class="float-icon" style="--delay:1.8s;--x:12%;--y:75%;">✨</span>
+                </div>
+                <div class="badge animate-in">🎉 That's a Wrap!</div>
+                <h1 class="title animate-in delay-1">Thank <span class="gradient-text">You!</span></h1>
+                <p class="subtitle animate-in delay-2">Questions, feedback, or discussion?</p>
+                <div class="recap-pills animate-in delay-3">
+                    <span class="recap-pill">📖 Definition</span>
+                    <span class="recap-pill">⚖️ MPA vs SPA</span>
+                    <span class="recap-pill">⚡ Benefits</span>
+                    <span class="recap-pill">🏗️ Principles</span>
+                    <span class="recap-pill">🛠️ Technologies</span>
+                    <span class="recap-pill">⚠️ Challenges</span>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Navigation Controls -->
+    <nav class="nav-controls" id="navControls">
+        <button class="nav-btn" id="prevBtn" aria-label="Previous slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <div class="slide-counter">
+            <span id="currentSlide">1</span>
+            <span class="counter-sep">/</span>
+            <span id="totalSlides">11</span>
+        </div>
+        <button class="nav-btn" id="nextBtn" aria-label="Next slide">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg>
+        </button>
+    </nav>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <!-- Keyboard hint -->
+    <div class="keyboard-hint" id="keyboardHint">
+        Use <kbd>←</kbd> <kbd>→</kbd> arrow keys or click to navigate
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
